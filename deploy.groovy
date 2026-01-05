@@ -8,7 +8,6 @@ pipeline {
             description: 'EC2 public IP'
         )
     }
-
     environment {
         SSH_KEY64 = credentials('SSH_KEY64')
     }
